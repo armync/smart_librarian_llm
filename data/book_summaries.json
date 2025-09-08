@@ -1,0 +1,20 @@
+[
+  {"title":"The Hunger Games","short_summary":"In a dystopian society, children are forced to fight to the death in televised games.","themes":["dystopia","survival","rebellion"]},
+  {"title":"Dune","short_summary":"A struggle for power, survival, and ecology on the desert planet Arrakis.","themes":["politics","ecology","sci-fi"]},
+  {"title":"The Hobbit","short_summary":"Bilbo Baggins joins an unexpected journey to reclaim a dragon’s treasure.","themes":["adventure","friendship","magic"]},
+  {"title":"Fahrenheit 451","short_summary":"In a world where books are burned, free thought becomes a crime.","themes":["censorship","freedom","knowledge"]},
+  {"title":"To Kill a Mockingbird","short_summary":"A young girl learns about justice and prejudice in the American South.","themes":["justice","morality","coming-of-age"]},
+  {"title":"Harry Potter and the Philosopher's Stone","short_summary":"A young boy discovers he is a wizard and attends a magical school.","themes":["friendship","courage","magic"]},
+  {"title":"The Book Thief","short_summary":"A girl discovers the power of words in Nazi Germany.","themes":["war","family","hope"]},
+  {"title":"The Lord of the Rings","short_summary":"A fellowship embarks on a perilous quest to destroy the One Ring.","themes":["friendship","sacrifice","fantasy"]},
+  {"title":"Pride and Prejudice","short_summary":"Elizabeth Bennet navigates love, pride, and social expectations.","themes":["love","society","class"]},
+  {"title":"The Catcher in the Rye","short_summary":"Holden Caulfield searches for authenticity in a world of phoniness.","themes":["alienation","identity","youth"]},
+  {"title":"1984","short_summary":"A dystopian world where Big Brother controls every aspect of life.","themes":["surveillance","oppression","control"]},
+  {"title":"The Name of the Wind","short_summary":"Kvothe recounts his magical, tragic, and adventurous life story.","themes":["magic","mystery","adventure"]},
+  {"title":"Morometii","short_summary":"A Romanian peasant family faces change and hardship in rural society.","themes":["family","tradition","social change"]},
+  {"title":"The Maze Runner","short_summary":"A group of teens trapped in a deadly maze seek escape and truth.","themes":["mystery","survival","teamwork"]},
+  {"title":"The Great Gatsby","short_summary":"A tragic love story set in the glamorous Jazz Age.","themes":["love","wealth","illusion"]},
+  {"title":"Brave New World","short_summary":"A society built on technology and pleasure hides deep dehumanization.","themes":["dystopia","control","identity"]},
+  {"title":"Amintiri din copilarie","short_summary":"Humorous childhood memories from rural Moldova.","themes":["childhood","humor","tradition"]},
+  {"title":"Don Quixote","short_summary":"A delusional knight sets out on absurd adventures in search of glory.","themes":["idealism","adventure","satire"]}
+]

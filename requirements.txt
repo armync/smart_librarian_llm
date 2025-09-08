@@ -1,0 +1,7 @@
+openai
+chromadb
+fastapi
+uvicorn[standard]
+python-dotenv
+tiktoken
+pydantic
